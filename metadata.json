@@ -1,0 +1,6 @@
+{
+  "name": "CampusFix",
+  "description": "Smart college complaint management system with role-based dashboards, real-time tracking, AI-assisted triage, email alerts, and PostgreSQL persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
